@@ -1,0 +1,3 @@
+db.url=jdbc:postgresql://HOST:5432/iee2021095?currentSchema=iee2021095
+db.user=iee2021095
+db.password=ΒΑΛΕ_ΕΔΩ_ΤΟΝ_ΚΩΔΙΚΟ

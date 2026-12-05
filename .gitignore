@@ -1,0 +1,10 @@
+db.properties
+
+*.csv
+*.csv.gz
+*.zip
+
+.idea/
+*.iml
+target/
+out/
